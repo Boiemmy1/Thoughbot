@@ -1,0 +1,235 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+nav{
+    top: 0%;
+    background-color: hsl(0, 0%, 100%);
+    height: 70px;
+    display: flex; 
+    padding-left:20px;  
+    min-width: 100px;
+    position: fixed;
+}
+ul li{
+    list-style-type: none;
+}
+li{
+    display: inline-block;
+    margin-top: 25px;
+    margin-left: 100px;
+}
+li a{
+    font-size: 12px;
+    color: black;
+    text-decoration: none;
+}
+li a:hover{
+    color: red;
+    text-decoration: underline;
+}
+.get{
+    margin-left: 145px;
+    height: 30px;
+    border-radius: 15px;
+    width: 31px;
+    margin-top: 20px;
+    border: none;
+}
+.grab{
+    border-radius: 15px;
+    height: 30px;
+    width: 130px;
+    margin-top: 20px;
+    margin-left: 10px;
+    background-color: #E03131;
+    border: none;
+}
+.grab a{
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+    
+}
+.h1{
+    margin-left: 200px;
+    font-family: Calibre, system-ui, -apple-system, BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;;
+    font-weight: 600px;
+    font-size: 38px;
+}
+.p{
+    margin-left: 200px;
+    font-family: Calibre, system-ui, -apple-system, BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;;
+}
+.p a{
+    color: #E03131;
+}
+.hr{
+    margin-left: 200px;
+    width: 700px;
+}
+.topic{
+    margin-left: 200px;
+    background-color: #E03131;
+    height: 33px;
+    border-radius: 15px;
+    width: 80px;
+    border: none;
+}
+.topic a{
+    color: white;
+    text-decoration: none;
+}
+.fuck{
+    border-radius: 15px;
+    height: 33px;
+    width: 70px;
+    border: 1px solid #575764;
+    background-color: white;
+}
+.fuck a{
+    text-decoration: none;
+    color: #575764;
+}
+.fuck a:hover{
+    color: #E03131;
+}
+.plantain{
+    margin-left: 586px;
+    margin-top: -25px;
+    font-size: small;
+    font-family: Calibre, system-ui, -apple-system, BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;;
+    font-weight: bold;
+}
+.plantain a{
+    color: #575764;
+}
+.plantain a:hover{
+    color: #E03131;
+}
+.plus{
+    margin-left: 200px;
+}
+.plus a{
+    text-decoration: none;
+    color: black;
+    font-family: Calibre, system-ui, -apple-system, BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;;
+}
+.plus a:hover{
+    color: #E03131;
+}
+.pluss{
+    margin-left: 200px;
+    font-family: Calibre, system-ui, -apple-system, BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;;
+}
+.plusss{
+    margin-left: 200px;
+}
+.plusss a{
+    text-decoration: none;
+    color: #E03131;
+    font-family: Calibre, system-ui, -apple-system, BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+}
+.plussss{
+    margin-left: 200px;
+}
+.plussss a{
+    text-decoration: none;
+    color: #575764;
+}
+.plussss a:hover{
+color: #E03131;
+}
+.dive{
+    margin-left: 200px;
+    background-color: #F0F0F8;
+    width: 501px;
+    height: 160px;
+    padding: 30px;
+    border-radius: 4px;
+    font-family: Calibre, system-ui, -apple-system, BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;
+}
+.pin{ 
+    width: 380px;
+    height: 33px;
+}
+.pina{
+    height: 33px;
+    width: 100px;
+    border-radius: 15px;
+    margin-left: 10px;
+    border: none;
+    background-color: #E03131;
+}
+.pina a{
+text-decoration: none;
+color: white;
+font-weight: 700;
+}
+.paint{
+    text-align: center;
+}
+.paint a{
+    text-decoration: none;
+    color: #E03131;
+}
+.last{
+    top: 0%;
+    padding: 50px;
+    background-color: #29292C;
+    height: 240px;
+}
+.rule{
+    margin-left: 500px;
+    margin-top: -50px;
+    font-family: Calibre, system-ui, -apple-system, BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;;
+}
+.rule a{
+    color: white;
+   
+} 
+.rule a:hover{
+    color: #E03131;
+}
+.rules{
+    margin-left: 690px;
+    margin-top: -90px;
+    font-family: Calibre, system-ui, -apple-system, BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;;
+}
+.rules a{
+    color: white;
+   
+} 
+.rules a:hover{
+    color: #E03131;
+}
+.ruless{
+    margin-left: 900px;
+    margin-top: -107px;
+    font-family: Calibre, system-ui, -apple-system, BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif;;
+}
+.ruless a{
+    color: white;
+   
+} 
+.ruless a:hover{
+    color: #E03131;
+}
+.bass{
+    color: #A8B5B7;
+    font-family: Calibre, system-ui, -apple-system, BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif; ;
+    font-size: smaller;
+}
+.basss{
+    margin-left: 500px;
+    margin-top: -60px;
+    font-family: Calibre, system-ui, -apple-system, BlinkMacSystemFont, "Avenir Next", Avenir, "Segoe UI", "Lucida Grande", "Helvetica Neue", Helvetica, "Fira Sans", Roboto, Noto, "Droid Sans", Cantarell, Oxygen, Ubuntu, "Franklin Gothic Medium", "Century Gothic", "Liberation Sans", sans-serif; ;
+    font-size: small;
+    color: #A8B5B7;
+}
+.basss a{
+    color: #A8B5B7;
+}
+.basss a:hover{
+    color: #E03131;
+}
